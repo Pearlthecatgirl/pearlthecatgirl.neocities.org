@@ -2,8 +2,53 @@
    HTML content. To learn how to do something, just try searching Google for questions like
    "how to change link color." */
 
+:root {
+	color-scheme: dark light; /* Light dark */
+	--bg_main_color:light-dark(#000000, #ff0000);
+	--bg_alt_1_color:light-dark(#7840b7, #ff0000);
+	--bg_alt_2_color:light-dark(#a085b7, #ff0000);
+	--bg_alt_3_color:light-dark(#37beac, #ff0000);
+	--bg_alt_4_color:light-dark(#fffade, #ff0000);
+	--border_1_color:light-dark(#000000, #ffffff);
+	--accent_1_color:light-dark(#000000, #000000);
+	--accent_2_color:light-dark(#000000, #000000);
+	--accent_3_color:light-dark(#000000, #000000);
+	--urgent_color:light-dark(#ff0000, #ff0000);
+	--font_main_color:light-dark(#faeefa, #000000);
+	--font_main: Verdana;
+
+	--bar_height: 50px;
+}
+
+
 body {
-  background-color: #222222;
-  color: #dddddd;
-  font-family: Verdana;
+  background-color: var(--bg_main_color);
+  color: var(--font_main_color);
+  font-family: var(--font_main);
+}
+
+.bar {
+	background-color:  var(--bg_alt_1_color);
+	text-decoration: none;
+	display: block;
+	height: var(--bar_height);
+	list-style: none;
+}
+
+.bar_block a {
+	background-color:  var(--bg_alt_2_color);
+	border-color: var(--accent_2_color);
+	text-decoration: none;
+	color: var(--font_main_color);
+	text-align: center;
+	vertical-align: middle;
+	display: inline-block;
+	height: 100%;
+}
+
+.bar_block {
+	display: inline-block;
+	vertical-align: middle;
+	border: 1px solid var(--border_1_color);
+	height: 100%;
 }
